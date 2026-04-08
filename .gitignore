@@ -1,0 +1,5 @@
+﻿data/corpus.parquet
+data/**/*.npy
+data/**/*.parquet
+submissions/*.zip
+.DS_Store
